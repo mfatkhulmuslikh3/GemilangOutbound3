@@ -1,5 +1,5 @@
 # Robots.txt – Gemilang Katun Outbound
-# https://gemilang-outbound3.vercel.app/
+# https://gemilangoutbound3.netlify.app/
 
 User-agent: *
 Allow: /
@@ -31,4 +31,4 @@ User-agent: ClaudeBot
 Allow: /
 
 # Sitemap location
-Sitemap: https://gemilang-outbound3.vercel.app/sitemap.xml
+Sitemap: https://gemilangoutbound3.netlify.app/sitemap.xml
